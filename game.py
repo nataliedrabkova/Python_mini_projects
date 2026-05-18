@@ -1,3 +1,5 @@
+# GAME: rock, papper, scissors
+
 import random
 
 
